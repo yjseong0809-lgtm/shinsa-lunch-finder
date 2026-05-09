@@ -1,8 +1,27 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🗺️ 신사 런치 파인더
 
-## Getting Started
+신사스퀘어 근처 밥집·카페를 거리·가격 조건으로 즉시 필터링하는 웹앱.
 
-First, run the development server:
+## 필터 조건
+
+- **도보 거리**: 5분 / 10분 / 15분 이내
+- **밥집 가격**: 1만원 이하 / 1.2만원 이하
+- **카페 아메리카노**: 3천원 / 4천원 / 5천원 이하
+
+## 실행
+
+```bash
+npm install
+npm run dev
+```
+
+브라우저에서 http://localhost:3000 열기.
+
+## 데이터 추가/수정
+
+`data/places.ts` 파일에서 장소를 직접 추가하거나 수정하면 됩니다.
+
+## Getting Started (원본)
 
 ```bash
 npm run dev

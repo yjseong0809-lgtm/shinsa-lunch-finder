@@ -1,0 +1,178 @@
+export type Category = 'restaurant' | 'cafe';
+
+export type Place = {
+  id: string;
+  name: string;
+  category: Category;
+  walkingMinutes: number;
+  priceRange: number; // 밥집: 1인 평균 식사비 / 카페: 아메리카노 가격
+  description: string;
+  tags: string[];
+};
+
+export const places: Place[] = [
+  // 밥집
+  {
+    id: 'r1',
+    name: '신사 해장국',
+    category: 'restaurant',
+    walkingMinutes: 3,
+    priceRange: 9000,
+    description: '뚝배기 소고기국밥, 든든한 한 끼',
+    tags: ['한식', '국밥', '혼밥 가능'],
+  },
+  {
+    id: 'r2',
+    name: '도산 김치찌개',
+    category: 'restaurant',
+    walkingMinutes: 5,
+    priceRange: 10000,
+    description: '묵은지 삼겹살 김치찌개, 공기밥 무한리필',
+    tags: ['한식', '찌개', '가성비'],
+  },
+  {
+    id: 'r3',
+    name: '압구정 초밥',
+    category: 'restaurant',
+    walkingMinutes: 8,
+    priceRange: 12000,
+    description: '런치 세트 초밥 12피스 + 미소국',
+    tags: ['일식', '초밥', '런치세트'],
+  },
+  {
+    id: 'r4',
+    name: '신사 쌀국수',
+    category: 'restaurant',
+    walkingMinutes: 5,
+    priceRange: 9500,
+    description: '베트남 정통 쌀국수·분짜',
+    tags: ['베트남', '쌀국수', '가벼운 점심'],
+  },
+  {
+    id: 'r5',
+    name: '강남면옥',
+    category: 'restaurant',
+    walkingMinutes: 10,
+    priceRange: 11000,
+    description: '평양냉면·온면, 직접 뽑는 면',
+    tags: ['한식', '냉면', '조용한'],
+  },
+  {
+    id: 'r6',
+    name: '신사 마라탕',
+    category: 'restaurant',
+    walkingMinutes: 7,
+    priceRange: 10000,
+    description: '재료 선택 마라탕, 1인 100g당 1,000원',
+    tags: ['중식', '마라탕', '혼밥 가능'],
+  },
+  {
+    id: 'r7',
+    name: '도산 돈가스',
+    category: 'restaurant',
+    walkingMinutes: 12,
+    priceRange: 11000,
+    description: '수제 등심 돈가스, 샐러드바 포함',
+    tags: ['일식', '돈가스', '샐러드'],
+  },
+  {
+    id: 'r8',
+    name: '신사 곱창볶음',
+    category: 'restaurant',
+    walkingMinutes: 6,
+    priceRange: 12000,
+    description: '점심 한정 1인 곱창볶음 세트',
+    tags: ['한식', '곱창', '점심특선'],
+  },
+  {
+    id: 'r9',
+    name: '청담 순두부',
+    category: 'restaurant',
+    walkingMinutes: 14,
+    priceRange: 9000,
+    description: '순두부찌개 + 계란찜 + 밑반찬',
+    tags: ['한식', '순두부', '건강식'],
+  },
+  {
+    id: 'r10',
+    name: '갈비탕 신사점',
+    category: 'restaurant',
+    walkingMinutes: 9,
+    priceRange: 12000,
+    description: '사골 진국 갈비탕, 깍두기 무한',
+    tags: ['한식', '갈비탕', '든든'],
+  },
+  // 카페
+  {
+    id: 'c1',
+    name: '메가커피 신사점',
+    category: 'cafe',
+    walkingMinutes: 3,
+    priceRange: 2000,
+    description: '가성비 아메리카노, 넓은 좌석',
+    tags: ['체인', '가성비', '넓음'],
+  },
+  {
+    id: 'c2',
+    name: '컴포즈커피 도산점',
+    category: 'cafe',
+    walkingMinutes: 5,
+    priceRange: 2500,
+    description: '저렴한 커피, 빠른 픽업',
+    tags: ['체인', '가성비', '테이크아웃'],
+  },
+  {
+    id: 'c3',
+    name: '스타벅스 신사역점',
+    category: 'cafe',
+    walkingMinutes: 7,
+    priceRange: 4500,
+    description: '2층 통창 자리, 미팅하기 좋음',
+    tags: ['체인', '미팅', '통창'],
+  },
+  {
+    id: 'c4',
+    name: '블루보틀 압구정',
+    category: 'cafe',
+    walkingMinutes: 12,
+    priceRange: 5500,
+    description: '스페셜티 원두, 조용한 작업 공간',
+    tags: ['스페셜티', '작업', '조용'],
+  },
+  {
+    id: 'c5',
+    name: '신사 로스터리',
+    category: 'cafe',
+    walkingMinutes: 8,
+    priceRange: 4000,
+    description: '직접 로스팅, 산미 있는 싱글오리진',
+    tags: ['스페셜티', '로스터리', '개인카페'],
+  },
+  {
+    id: 'c6',
+    name: '할리스 신사점',
+    category: 'cafe',
+    walkingMinutes: 6,
+    priceRange: 4000,
+    description: '넓은 좌석, 콘센트 많음',
+    tags: ['체인', '넓음', '콘센트'],
+  },
+  {
+    id: 'c7',
+    name: '투썸플레이스 도산점',
+    category: 'cafe',
+    walkingMinutes: 10,
+    priceRange: 4500,
+    description: '케이크류 다양, 분위기 있음',
+    tags: ['체인', '케이크', '디저트'],
+  },
+  {
+    id: 'c8',
+    name: '동네카페 신사',
+    category: 'cafe',
+    walkingMinutes: 4,
+    priceRange: 3000,
+    description: '골목 안 작은 카페, 아늑함',
+    tags: ['개인카페', '아늑', '조용'],
+  },
+];
